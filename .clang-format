@@ -1,0 +1,8 @@
+BasedOnStyle: Google
+IndentWidth: 4
+ContinuationIndentWidth: 8
+TabWidth: 4
+UseTab: Never
+NamespaceIndentation: All
+ColumnLimit: 100
+AllowShortFunctionsOnASingleLine: Empty

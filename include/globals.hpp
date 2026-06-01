@@ -4,6 +4,7 @@
 
 extern SystemState gState;
 
-void resetMockState();
+void resetSystemState();
 void markUserActivity();
 uint32_t uptimeSeconds();
+String formatDuration(uint32_t seconds);

@@ -6,24 +6,24 @@
 using MenuAction = void (*)();
 
 enum class MenuItemKind : uint8_t {
-  Branch,
-  Action,
-  Toggle,
-  Value,
+    Branch,
+    Action,
+    Toggle,
+    Value,
 };
 
 struct MenuItem {
-  const char *label;
-  MenuItemKind kind;
-  const MenuItem *children;
-  uint8_t childCount;
-  MenuAction action;
+    const char *label;
+    MenuItemKind kind;
+    const MenuItem *children;
+    uint8_t childCount;
+    MenuAction action;
 };
 
 struct MenuView {
-  const MenuItem *items = nullptr;
-  uint8_t count = 0;
-  uint8_t selected = 0;
+    const MenuItem *items = nullptr;
+    uint8_t count = 0;
+    uint8_t selected = 0;
 };
 
 void menuInit();
